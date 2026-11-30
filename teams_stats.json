@@ -1,332 +1,332 @@
 {
   "Arsenal": {
     "home": {
-      "shots": 18.0,
-      "sot": 7.0,
-      "corners": 6.8,
-      "cards": 1.4
+      "shots": 17.17,
+      "sot": 6.67,
+      "corners": 6.67,
+      "cards": 1.83
     },
     "away": {
-      "shots": 9.6,
-      "sot": 2.6,
-      "corners": 4.4,
-      "cards": 1.8
+      "shots": 10.17,
+      "sot": 2.83,
+      "corners": 4.17,
+      "cards": 2.0
     }
   },
   "Coventry": {
     "home": {
-      "shots": 11.8,
-      "sot": 4.2,
-      "corners": 4.2,
+      "shots": 11.67,
+      "sot": 4.67,
+      "corners": 4.17,
       "cards": 1.0
     },
     "away": {
-      "shots": 10.6,
-      "sot": 2.4,
+      "shots": 10.17,
+      "sot": 2.5,
       "corners": 3.0,
-      "cards": 1.4
+      "cards": 1.33
     }
   },
   "Hull": {
     "home": {
-      "shots": 9.8,
-      "sot": 3.6,
-      "corners": 4.4,
-      "cards": 1.8
+      "shots": 10.0,
+      "sot": 3.83,
+      "corners": 4.17,
+      "cards": 1.83
     },
     "away": {
-      "shots": 10.8,
-      "sot": 2.6,
-      "corners": 3.8,
-      "cards": 3.6
+      "shots": 10.83,
+      "sot": 3.0,
+      "corners": 4.0,
+      "cards": 3.67
     }
   },
   "Manchester United": {
     "home": {
-      "shots": 20.8,
-      "sot": 6.4,
-      "corners": 6.2,
-      "cards": 2.2
+      "shots": 21.5,
+      "sot": 6.67,
+      "corners": 6.0,
+      "cards": 2.33
     },
     "away": {
-      "shots": 17.8,
-      "sot": 4.4,
-      "corners": 6.4,
-      "cards": 2.6
+      "shots": 16.5,
+      "sot": 4.17,
+      "corners": 6.17,
+      "cards": 2.33
     }
   },
   "Everton": {
     "home": {
-      "shots": 15.2,
-      "sot": 5.0,
-      "corners": 3.8,
-      "cards": 1.8
+      "shots": 15.0,
+      "sot": 4.83,
+      "corners": 4.0,
+      "cards": 1.83
     },
     "away": {
-      "shots": 12.8,
-      "sot": 5.0,
-      "corners": 5.4,
-      "cards": 1.8
+      "shots": 11.33,
+      "sot": 4.5,
+      "corners": 5.0,
+      "cards": 1.83
     }
   },
   "Crystal Palace": {
     "home": {
-      "shots": 13.8,
-      "sot": 4.6,
-      "corners": 4.8,
-      "cards": 2.0
+      "shots": 13.0,
+      "sot": 4.5,
+      "corners": 4.83,
+      "cards": 1.83
     },
     "away": {
-      "shots": 8.0,
-      "sot": 3.0,
-      "corners": 1.8,
-      "cards": 1.4
+      "shots": 9.0,
+      "sot": 3.33,
+      "corners": 2.5,
+      "cards": 1.5
     }
   },
   "Ipswich": {
     "home": {
-      "shots": 10.4,
-      "sot": 3.6,
-      "corners": 2.2,
-      "cards": 1.2
+      "shots": 11.0,
+      "sot": 3.83,
+      "corners": 2.5,
+      "cards": 1.33
     },
     "away": {
-      "shots": 11.4,
-      "sot": 4.2,
-      "corners": 3.4,
-      "cards": 2.6
+      "shots": 11.33,
+      "sot": 4.0,
+      "corners": 3.83,
+      "cards": 2.33
     }
   },
   "Sunderland": {
     "home": {
-      "shots": 12.0,
-      "sot": 3.2,
-      "corners": 4.0,
-      "cards": 2.6
+      "shots": 11.17,
+      "sot": 2.83,
+      "corners": 3.5,
+      "cards": 2.67
     },
     "away": {
-      "shots": 12.4,
-      "sot": 4.0,
-      "corners": 4.0,
-      "cards": 2.4
+      "shots": 11.5,
+      "sot": 3.5,
+      "corners": 3.67,
+      "cards": 2.33
     }
   },
   "Nottingham Forest": {
     "home": {
-      "shots": 14.6,
-      "sot": 2.8,
-      "corners": 4.4,
-      "cards": 1.4
+      "shots": 13.83,
+      "sot": 3.5,
+      "corners": 3.83,
+      "cards": 1.5
     },
     "away": {
       "shots": 18.0,
-      "sot": 4.4,
-      "corners": 4.6,
-      "cards": 2.6
+      "sot": 3.83,
+      "corners": 4.5,
+      "cards": 2.67
     }
   },
   "Leeds": {
     "home": {
-      "shots": 13.6,
-      "sot": 3.8,
-      "corners": 4.4,
-      "cards": 1.2
+      "shots": 15.0,
+      "sot": 4.17,
+      "corners": 5.17,
+      "cards": 1.17
     },
     "away": {
-      "shots": 10.6,
-      "sot": 3.6,
-      "corners": 4.2,
-      "cards": 2.4
+      "shots": 12.33,
+      "sot": 4.33,
+      "corners": 3.83,
+      "cards": 2.5
     }
   },
   "Brentford": {
     "home": {
-      "shots": 13.6,
-      "sot": 3.8,
-      "corners": 4.2,
-      "cards": 2.6
+      "shots": 14.83,
+      "sot": 4.33,
+      "corners": 4.5,
+      "cards": 2.17
     },
     "away": {
-      "shots": 12.6,
-      "sot": 3.4,
-      "corners": 3.6,
-      "cards": 2.8
+      "shots": 12.5,
+      "sot": 3.5,
+      "corners": 3.83,
+      "cards": 2.5
     }
   },
   "Tottenham": {
     "home": {
-      "shots": 20.2,
-      "sot": 5.8,
-      "corners": 9.6,
-      "cards": 0.8
+      "shots": 19.83,
+      "sot": 6.33,
+      "corners": 9.33,
+      "cards": 1.33
     },
     "away": {
-      "shots": 10.8,
-      "sot": 3.0,
-      "corners": 5.4,
-      "cards": 2.4
+      "shots": 10.67,
+      "sot": 3.17,
+      "corners": 5.33,
+      "cards": 2.33
     }
   },
   "Brighton": {
     "home": {
-      "shots": 19.0,
-      "sot": 6.2,
-      "corners": 6.4,
+      "shots": 20.17,
+      "sot": 6.5,
+      "corners": 5.83,
       "cards": 3.0
     },
     "away": {
-      "shots": 14.8,
-      "sot": 4.2,
-      "corners": 3.8,
-      "cards": 2.0
+      "shots": 14.83,
+      "sot": 4.83,
+      "corners": 3.83,
+      "cards": 2.5
     }
   },
   "Aston Villa": {
     "home": {
-      "shots": 11.6,
-      "sot": 3.4,
-      "corners": 4.2,
-      "cards": 2.4
+      "shots": 12.83,
+      "sot": 4.0,
+      "corners": 4.67,
+      "cards": 2.33
     },
     "away": {
-      "shots": 12.2,
-      "sot": 3.2,
-      "corners": 2.6,
-      "cards": 1.8
+      "shots": 13.67,
+      "sot": 4.0,
+      "corners": 3.33,
+      "cards": 2.33
     }
   },
   "Manchester City": {
     "home": {
-      "shots": 16.8,
-      "sot": 5.6,
-      "corners": 5.6,
-      "cards": 0.6
+      "shots": 16.5,
+      "sot": 5.17,
+      "corners": 6.0,
+      "cards": 0.67
     },
     "away": {
-      "shots": 13.2,
-      "sot": 5.2,
-      "corners": 6.6,
-      "cards": 2.6
+      "shots": 13.5,
+      "sot": 5.17,
+      "corners": 6.0,
+      "cards": 2.83
     }
   },
   "Bournemouth": {
     "home": {
-      "shots": 17.2,
-      "sot": 5.6,
-      "corners": 4.8,
-      "cards": 2.8
+      "shots": 17.5,
+      "sot": 5.83,
+      "corners": 5.0,
+      "cards": 2.5
     },
     "away": {
-      "shots": 11.2,
-      "sot": 4.2,
-      "corners": 4.8,
-      "cards": 2.6
+      "shots": 11.17,
+      "sot": 4.5,
+      "corners": 4.33,
+      "cards": 3.17
     }
   },
   "Newcastle United": {
     "home": {
-      "shots": 13.2,
-      "sot": 2.8,
-      "corners": 3.6,
-      "cards": 3.8
+      "shots": 13.0,
+      "sot": 2.83,
+      "corners": 4.0,
+      "cards": 3.67
     },
     "away": {
-      "shots": 11.2,
-      "sot": 4.0,
+      "shots": 10.33,
+      "sot": 3.67,
       "corners": 5.0,
-      "cards": 2.6
+      "cards": 2.83
     }
   },
   "Liverpool": {
     "home": {
-      "shots": 14.0,
-      "sot": 3.4,
-      "corners": 4.8,
-      "cards": 2.6
+      "shots": 16.33,
+      "sot": 4.67,
+      "corners": 6.5,
+      "cards": 2.33
     },
     "away": {
-      "shots": 18.0,
-      "sot": 6.0,
-      "corners": 5.6,
-      "cards": 3.0
+      "shots": 18.5,
+      "sot": 5.5,
+      "corners": 6.17,
+      "cards": 2.67
     }
   },
   "Fulham": {
     "home": {
-      "shots": 16.0,
-      "sot": 5.8,
-      "corners": 5.8,
-      "cards": 1.6
+      "shots": 14.67,
+      "sot": 5.33,
+      "corners": 5.33,
+      "cards": 1.67
     },
     "away": {
-      "shots": 12.0,
-      "sot": 3.4,
+      "shots": 10.83,
+      "sot": 3.5,
       "corners": 6.0,
-      "cards": 2.4
+      "cards": 2.5
     }
   },
   "Chelsea": {
     "home": {
-      "shots": 13.0,
-      "sot": 6.6,
-      "corners": 5.4,
-      "cards": 1.6
+      "shots": 13.17,
+      "sot": 6.0,
+      "corners": 5.0,
+      "cards": 1.5
     },
     "away": {
-      "shots": 14.2,
-      "sot": 4.8,
-      "corners": 5.6,
+      "shots": 13.33,
+      "sot": 4.5,
+      "corners": 5.0,
       "cards": 3.0
     }
   },
   "Inter": {
     "home": {
-      "shots": 22.5,
-      "sot": 7.67,
-      "corners": 6.0,
-      "cards": 0.83
+      "shots": 21.43,
+      "sot": 7.14,
+      "corners": 5.71,
+      "cards": 1.0
     },
     "away": {
-      "shots": 19.8,
+      "shots": 19.17,
       "sot": 6.0,
-      "corners": 6.2,
-      "cards": 2.0
+      "corners": 6.17,
+      "cards": 1.83
     }
   },
   "Monza": {
     "home": {
-      "shots": 15.6,
-      "sot": 5.8,
-      "corners": 4.2,
-      "cards": 2.6
+      "shots": 15.17,
+      "sot": 5.67,
+      "corners": 4.0,
+      "cards": 2.17
     },
     "away": {
-      "shots": 11.5,
-      "sot": 5.33,
+      "shots": 12.0,
+      "sot": 5.0,
       "corners": 4.0,
-      "cards": 1.5
+      "cards": 1.43
     }
   },
   "Udinese": {
     "home": {
-      "shots": 15.67,
-      "sot": 4.67,
-      "corners": 5.33,
-      "cards": 2.17
+      "shots": 15.43,
+      "sot": 4.57,
+      "corners": 5.0,
+      "cards": 2.0
     },
     "away": {
-      "shots": 13.2,
-      "sot": 4.2,
+      "shots": 12.83,
+      "sot": 4.0,
       "corners": 4.0,
-      "cards": 1.0
+      "cards": 1.17
     }
   },
   "Como": {
     "home": {
-      "shots": 20.25,
-      "sot": 5.25,
-      "corners": 7.75,
-      "cards": 1.5
+      "shots": 18.17,
+      "sot": 5.83,
+      "corners": 7.5,
+      "cards": 1.33
     },
     "away": {
       "shots": 18.14,
@@ -343,38 +343,38 @@
       "cards": 2.29
     },
     "away": {
-      "shots": 10.5,
-      "sot": 2.5,
-      "corners": 3.25,
-      "cards": 2.25
+      "shots": 10.67,
+      "sot": 3.0,
+      "corners": 3.83,
+      "cards": 1.67
     }
   },
   "Napoli": {
     "home": {
-      "shots": 15.2,
-      "sot": 5.6,
-      "corners": 5.2,
-      "cards": 1.4
+      "shots": 16.33,
+      "sot": 6.33,
+      "corners": 5.67,
+      "cards": 1.5
     },
     "away": {
-      "shots": 15.83,
-      "sot": 5.67,
-      "corners": 5.5,
-      "cards": 1.17
+      "shots": 16.57,
+      "sot": 6.0,
+      "corners": 6.14,
+      "cards": 1.14
     }
   },
   "Parma": {
     "home": {
-      "shots": 11.5,
-      "sot": 3.17,
-      "corners": 3.5,
-      "cards": 1.5
+      "shots": 12.29,
+      "sot": 3.57,
+      "corners": 3.43,
+      "cards": 1.43
     },
     "away": {
-      "shots": 8.2,
-      "sot": 3.2,
-      "corners": 2.8,
-      "cards": 0.8
+      "shots": 9.17,
+      "sot": 3.33,
+      "corners": 3.17,
+      "cards": 1.17
     }
   },
   "Cagliari": {
@@ -385,52 +385,52 @@
       "cards": 1.8
     },
     "away": {
-      "shots": 11.33,
-      "sot": 4.67,
-      "corners": 3.67,
-      "cards": 1.67
+      "shots": 10.57,
+      "sot": 4.14,
+      "corners": 3.57,
+      "cards": 1.43
     }
   },
   "Frosinone": {
     "home": {
-      "shots": 18.83,
-      "sot": 7.17,
-      "corners": 6.17,
-      "cards": 1.33
+      "shots": 19.29,
+      "sot": 7.57,
+      "corners": 6.71,
+      "cards": 1.29
     },
     "away": {
-      "shots": 21.6,
-      "sot": 6.4,
-      "corners": 8.0,
-      "cards": 1.8
+      "shots": 20.5,
+      "sot": 5.83,
+      "corners": 8.17,
+      "cards": 2.17
     }
   },
   "Juventus": {
     "home": {
-      "shots": 15.2,
-      "sot": 4.4,
-      "corners": 7.8,
-      "cards": 1.4
+      "shots": 14.67,
+      "sot": 5.0,
+      "corners": 7.33,
+      "cards": 1.17
     },
     "away": {
-      "shots": 17.33,
-      "sot": 5.83,
-      "corners": 9.17,
-      "cards": 1.5
+      "shots": 15.71,
+      "sot": 5.14,
+      "corners": 8.29,
+      "cards": 1.43
     }
   },
   "Venezia": {
     "home": {
-      "shots": 13.67,
-      "sot": 4.67,
-      "corners": 3.33,
-      "cards": 2.0
+      "shots": 13.71,
+      "sot": 4.71,
+      "corners": 3.29,
+      "cards": 2.14
     },
     "away": {
-      "shots": 13.8,
-      "sot": 3.2,
-      "corners": 4.6,
-      "cards": 2.2
+      "shots": 13.67,
+      "sot": 2.83,
+      "corners": 4.17,
+      "cards": 1.83
     }
   },
   "Lecce": {
@@ -441,18 +441,18 @@
       "cards": 2.0
     },
     "away": {
-      "shots": 11.0,
-      "sot": 4.83,
-      "corners": 3.83,
-      "cards": 2.17
+      "shots": 10.86,
+      "sot": 4.43,
+      "corners": 3.71,
+      "cards": 2.14
     }
   },
   "Atalanta": {
     "home": {
-      "shots": 17.67,
-      "sot": 6.5,
-      "corners": 5.33,
-      "cards": 0.5
+      "shots": 17.29,
+      "sot": 7.0,
+      "corners": 5.29,
+      "cards": 0.71
     },
     "away": {
       "shots": 8.8,
@@ -463,10 +463,10 @@
   },
   "Sassuolo": {
     "home": {
-      "shots": 11.0,
+      "shots": 13.0,
       "sot": 4.0,
-      "corners": 3.4,
-      "cards": 2.0
+      "corners": 3.29,
+      "cards": 1.86
     },
     "away": {
       "shots": 14.0,
@@ -477,24 +477,24 @@
   },
   "Torino": {
     "home": {
-      "shots": 10.83,
-      "sot": 3.67,
-      "corners": 3.17,
-      "cards": 0.83
+      "shots": 11.0,
+      "sot": 4.14,
+      "corners": 3.14,
+      "cards": 0.86
     },
     "away": {
-      "shots": 10.4,
-      "sot": 3.4,
-      "corners": 4.6,
-      "cards": 1.8
+      "shots": 10.67,
+      "sot": 3.17,
+      "corners": 4.67,
+      "cards": 1.67
     }
   },
   "AC Milan": {
     "home": {
-      "shots": 10.4,
-      "sot": 4.4,
-      "corners": 2.2,
-      "cards": 0.8
+      "shots": 10.67,
+      "sot": 5.0,
+      "corners": 2.17,
+      "cards": 0.83
     },
     "away": {
       "shots": 12.33,
@@ -505,44 +505,44 @@
   },
   "Bologna": {
     "home": {
-      "shots": 13.4,
+      "shots": 14.17,
       "sot": 4.0,
-      "corners": 5.2,
-      "cards": 3.0
+      "corners": 5.67,
+      "cards": 2.67
     },
     "away": {
-      "shots": 13.67,
-      "sot": 5.0,
-      "corners": 4.83,
-      "cards": 1.33
+      "shots": 13.57,
+      "sot": 5.14,
+      "corners": 5.0,
+      "cards": 1.57
     }
   },
   "Lazio": {
     "home": {
-      "shots": 14.4,
-      "sot": 4.8,
-      "corners": 4.6,
-      "cards": 1.6
+      "shots": 13.67,
+      "sot": 5.0,
+      "corners": 5.33,
+      "cards": 1.5
     },
     "away": {
-      "shots": 13.5,
-      "sot": 4.67,
-      "corners": 5.0,
-      "cards": 1.5
+      "shots": 14.43,
+      "sot": 4.57,
+      "corners": 5.43,
+      "cards": 1.29
     }
   },
   "Roma": {
     "home": {
-      "shots": 22.83,
-      "sot": 7.33,
-      "corners": 7.33,
+      "shots": 22.29,
+      "sot": 7.43,
+      "corners": 6.71,
       "cards": 2.0
     },
     "away": {
-      "shots": 15.2,
-      "sot": 5.6,
-      "corners": 5.2,
-      "cards": 2.4
+      "shots": 15.83,
+      "sot": 6.17,
+      "corners": 5.67,
+      "cards": 2.0
     }
   },
   "Fiorentina": {
@@ -553,10 +553,10 @@
       "cards": 2.0
     },
     "away": {
-      "shots": 12.6,
-      "sot": 5.0,
-      "corners": 3.0,
-      "cards": 2.4
+      "shots": 12.43,
+      "sot": 5.14,
+      "corners": 3.71,
+      "cards": 2.14
     }
   }
 }
