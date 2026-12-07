@@ -7,18 +7,18 @@
       "cards": 1.83
     },
     "away": {
-      "shots": 10.17,
-      "sot": 2.83,
-      "corners": 4.17,
+      "shots": 11.14,
+      "sot": 3.29,
+      "corners": 4.0,
       "cards": 2.0
     }
   },
   "Coventry": {
     "home": {
-      "shots": 11.67,
-      "sot": 4.67,
-      "corners": 4.17,
-      "cards": 1.0
+      "shots": 13.0,
+      "sot": 5.14,
+      "corners": 4.14,
+      "cards": 0.86
     },
     "away": {
       "shots": 10.17,
@@ -29,10 +29,10 @@
   },
   "Hull": {
     "home": {
-      "shots": 10.0,
-      "sot": 3.83,
-      "corners": 4.17,
-      "cards": 1.83
+      "shots": 11.0,
+      "sot": 4.14,
+      "corners": 4.71,
+      "cards": 2.0
     },
     "away": {
       "shots": 10.83,
@@ -49,10 +49,10 @@
       "cards": 2.33
     },
     "away": {
-      "shots": 16.5,
-      "sot": 4.17,
-      "corners": 6.17,
-      "cards": 2.33
+      "shots": 16.0,
+      "sot": 4.0,
+      "corners": 5.71,
+      "cards": 2.43
     }
   },
   "Everton": {
@@ -63,10 +63,10 @@
       "cards": 1.83
     },
     "away": {
-      "shots": 11.33,
-      "sot": 4.5,
-      "corners": 5.0,
-      "cards": 1.83
+      "shots": 11.71,
+      "sot": 4.29,
+      "corners": 5.14,
+      "cards": 2.14
     }
   },
   "Crystal Palace": {
@@ -78,9 +78,9 @@
     },
     "away": {
       "shots": 9.0,
-      "sot": 3.33,
-      "corners": 2.5,
-      "cards": 1.5
+      "sot": 3.14,
+      "corners": 2.29,
+      "cards": 1.86
     }
   },
   "Ipswich": {
@@ -91,10 +91,10 @@
       "cards": 1.33
     },
     "away": {
-      "shots": 11.33,
-      "sot": 4.0,
-      "corners": 3.83,
-      "cards": 2.33
+      "shots": 11.57,
+      "sot": 3.71,
+      "corners": 4.29,
+      "cards": 2.29
     }
   },
   "Sunderland": {
@@ -105,10 +105,10 @@
       "cards": 2.67
     },
     "away": {
-      "shots": 11.5,
-      "sot": 3.5,
-      "corners": 3.67,
-      "cards": 2.33
+      "shots": 11.29,
+      "sot": 3.29,
+      "corners": 3.43,
+      "cards": 2.14
     }
   },
   "Nottingham Forest": {
@@ -119,10 +119,10 @@
       "cards": 1.5
     },
     "away": {
-      "shots": 18.0,
-      "sot": 3.83,
-      "corners": 4.5,
-      "cards": 2.67
+      "shots": 17.14,
+      "sot": 3.86,
+      "corners": 4.14,
+      "cards": 2.43
     }
   },
   "Leeds": {
@@ -133,18 +133,18 @@
       "cards": 1.17
     },
     "away": {
-      "shots": 12.33,
-      "sot": 4.33,
-      "corners": 3.83,
-      "cards": 2.5
+      "shots": 11.86,
+      "sot": 3.86,
+      "corners": 4.0,
+      "cards": 2.14
     }
   },
   "Brentford": {
     "home": {
-      "shots": 14.83,
-      "sot": 4.33,
-      "corners": 4.5,
-      "cards": 2.17
+      "shots": 14.57,
+      "sot": 4.29,
+      "corners": 4.29,
+      "cards": 2.0
     },
     "away": {
       "shots": 12.5,
@@ -155,10 +155,10 @@
   },
   "Tottenham": {
     "home": {
-      "shots": 19.83,
-      "sot": 6.33,
-      "corners": 9.33,
-      "cards": 1.33
+      "shots": 18.71,
+      "sot": 5.57,
+      "corners": 8.71,
+      "cards": 1.29
     },
     "away": {
       "shots": 10.67,
@@ -175,18 +175,18 @@
       "cards": 3.0
     },
     "away": {
-      "shots": 14.83,
-      "sot": 4.83,
-      "corners": 3.83,
-      "cards": 2.5
+      "shots": 14.86,
+      "sot": 4.57,
+      "corners": 4.29,
+      "cards": 2.43
     }
   },
   "Aston Villa": {
     "home": {
-      "shots": 12.83,
+      "shots": 13.0,
       "sot": 4.0,
-      "corners": 4.67,
-      "cards": 2.33
+      "corners": 5.29,
+      "cards": 2.43
     },
     "away": {
       "shots": 13.67,
@@ -197,10 +197,10 @@
   },
   "Manchester City": {
     "home": {
-      "shots": 16.5,
-      "sot": 5.17,
-      "corners": 6.0,
-      "cards": 0.67
+      "shots": 15.71,
+      "sot": 4.86,
+      "corners": 5.86,
+      "cards": 0.57
     },
     "away": {
       "shots": 13.5,
@@ -211,10 +211,10 @@
   },
   "Bournemouth": {
     "home": {
-      "shots": 17.5,
-      "sot": 5.83,
-      "corners": 5.0,
-      "cards": 2.5
+      "shots": 16.86,
+      "sot": 5.57,
+      "corners": 4.43,
+      "cards": 2.29
     },
     "away": {
       "shots": 11.17,
@@ -225,10 +225,10 @@
   },
   "Newcastle United": {
     "home": {
-      "shots": 13.0,
-      "sot": 2.83,
+      "shots": 12.86,
+      "sot": 3.14,
       "corners": 4.0,
-      "cards": 3.67
+      "cards": 3.57
     },
     "away": {
       "shots": 10.33,
@@ -239,10 +239,10 @@
   },
   "Liverpool": {
     "home": {
-      "shots": 16.33,
-      "sot": 4.67,
-      "corners": 6.5,
-      "cards": 2.33
+      "shots": 17.86,
+      "sot": 5.0,
+      "corners": 7.0,
+      "cards": 2.14
     },
     "away": {
       "shots": 18.5,
@@ -259,18 +259,18 @@
       "cards": 1.67
     },
     "away": {
-      "shots": 10.83,
-      "sot": 3.5,
-      "corners": 6.0,
-      "cards": 2.5
+      "shots": 10.57,
+      "sot": 3.29,
+      "corners": 5.29,
+      "cards": 2.43
     }
   },
   "Chelsea": {
     "home": {
-      "shots": 13.17,
-      "sot": 6.0,
-      "corners": 5.0,
-      "cards": 1.5
+      "shots": 14.71,
+      "sot": 6.57,
+      "corners": 6.0,
+      "cards": 1.43
     },
     "away": {
       "shots": 13.33,
@@ -379,10 +379,10 @@
   },
   "Cagliari": {
     "home": {
-      "shots": 10.4,
-      "sot": 3.2,
-      "corners": 4.0,
-      "cards": 1.8
+      "shots": 10.83,
+      "sot": 3.17,
+      "corners": 3.67,
+      "cards": 1.83
     },
     "away": {
       "shots": 10.57,
@@ -435,10 +435,10 @@
   },
   "Lecce": {
     "home": {
-      "shots": 13.4,
-      "sot": 4.4,
-      "corners": 5.4,
-      "cards": 2.0
+      "shots": 14.5,
+      "sot": 5.0,
+      "corners": 6.17,
+      "cards": 2.17
     },
     "away": {
       "shots": 10.86,
@@ -455,10 +455,10 @@
       "cards": 0.71
     },
     "away": {
-      "shots": 8.8,
+      "shots": 8.67,
       "sot": 4.0,
-      "corners": 2.4,
-      "cards": 2.0
+      "corners": 2.33,
+      "cards": 1.83
     }
   },
   "Sassuolo": {
@@ -497,10 +497,10 @@
       "cards": 0.83
     },
     "away": {
-      "shots": 12.33,
-      "sot": 4.5,
-      "corners": 3.17,
-      "cards": 2.83
+      "shots": 12.57,
+      "sot": 4.43,
+      "corners": 3.71,
+      "cards": 2.57
     }
   },
   "Bologna": {
